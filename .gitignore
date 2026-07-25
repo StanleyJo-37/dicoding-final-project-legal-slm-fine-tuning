@@ -1,0 +1,6 @@
+legal-slm-fine-tuned-4bit
+.vscode
+PDFs
+unsloth_compiled_cache
+
+.env

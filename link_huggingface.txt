@@ -1,0 +1,1 @@
+https://huggingface.co/stenlii667/qwen2.5-3B-4bit-legal-slm
