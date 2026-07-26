@@ -1,6 +1,8 @@
-legal-slm-fine-tuned-4bit
 .vscode
+
+legal-slm-fine-tuned-4bit
 PDFs
 unsloth_compiled_cache
+legal_documents_chromadb
 
 .env
